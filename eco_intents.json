@@ -1,0 +1,503 @@
+{
+  "intents": [
+    {
+      "id": "what_is_smart_bin",
+      "patterns": {
+        "en": [
+          "what is smart bin",
+          "what is this smart bin system",
+          "what does this system do",
+          "what exactly does this smart bin do",
+          "how is this bin different",
+          "can anyone use the smart bin"
+        ],
+        "hi": [
+          "smart bin kya hai",
+          "yah bin alag kaise hai",
+          "kya ise koi bhi use kar sakta hai"
+        ],
+        "te": [
+          "smart bin ante enti",
+          "ee bin ela pani chestundi",
+          "evaraina use cheyacha"
+        ],
+        "ta": [
+          "ஸ்மார்ட் பின் என்றால் என்ன",
+          "இந்த சிஸ்டம் என்ன செய்கிறது",
+          "யார் வேண்டுமானாலும் இதைப் பயன்படுத்தலாமா"
+        ]
+      },
+      "response": {
+        "en": "It’s an automated waste management system that detects, classifies, and segregates waste while rewarding users. It is designed for universal access, so anyone can use it!",
+        "hi": "यह एक ऑटोमेटेड सिस्टम है जो कचरे को पहचानता और अलग करता है और आपको रिवॉर्ड देता है। इसे कोई भी इस्तेमाल कर सकता है।",
+        "te": "Idi automated system, waste ni identify chesi segregate chesi rewards istundi. Ee system evaraina use cheyavachu.",
+        "ta": "இது ஒரு தானியங்கி கழிவு மேலாண்மை அமைப்பாகும், இது கழிவுகளைக் கண்டறிந்து, வகைப்படுத்தி, பிரிக்கிறது மற்றும் பயனர்களுக்கு வெகுமதிகளை வழங்குகிறது. இது அனைவருக்கும் எளிதாக இருக்கும் வகையில் வடிவமைக்கப்பட்டுள்ளது!"
+      }
+    },
+    {
+      "id": "how_it_works",
+      "patterns": {
+        "en": [
+          "how does it work",
+          "working process",
+          "working of smart bin",
+          "how does the smart bin function",
+          "is the smart bin fully automated",
+          "do users need training"
+        ],
+        "hi": [
+          "kaise kaam karta hai",
+          "kaise kaam karta hai smart bin",
+          "kya training chahiye"
+        ],
+        "te": [
+          "ela pani chestundi",
+          "pani chese vidhanam",
+          "training kavala"
+        ],
+        "ta": [
+          "இது எப்படி வேலை செய்கிறது",
+          "ஸ்மார்ட் பின் செயல்பாட்டு முறை",
+          "பயிற்சி தேவையா"
+        ]
+      },
+      "response": {
+        "en": "The bin uses sensors and AI to identify waste, sort it automatically into internal compartments, and assign eco points via a QR code. It is designed to be intuitive—no training required!",
+        "hi": "यह कचरे को पहचानने के लिए सेंसर और AI का उपयोग करता है, और रिवॉर्ड के लिए पॉइंट्स देता है। इसे इस्तेमाल करना बहुत आसान है।",
+        "te": "Idi sensors mariyu AI toh waste ni identify chesi points istundi. Idi use cheyadam chala easy.",
+        "ta": "இந்த பின் சென்சார்கள் மற்றும் AI-ஐப் பயன்படுத்தி கழிவுகளை அடையாளம் கண்டு, தானாகவே பிரித்து, QR குறியீடு மூலம் ஈக்கோ புள்ளிகளை வழங்குகிறது. இதைப் பயன்படுத்த பயிற்சி தேவையில்லை!"
+      }
+    },
+    {
+      "id": "problem_solved",
+      "patterns": {
+        "en": [
+          "what problem does this system solve",
+          "why do we need this",
+          "is the system environmentally beneficial"
+        ],
+        "hi": [
+          "yah system kaun si samasya hal karta hai",
+          "isaka fayda kya hai"
+        ],
+        "te": [
+          "ee system valla upayogam enti",
+          "ee problem solve chestundi"
+        ],
+        "ta": [
+          "இந்த சிஸ்டம் எந்த சிக்கலை தீர்க்கிறது",
+          "இது சுற்றுச்சூழலுக்கு நல்லதா"
+        ]
+      },
+      "response": {
+        "en": "It reduces improper waste disposal by ensuring correct segregation at the source. This promotes proper recycling, reduces pollution, and protects our environment.",
+        "hi": "यह कचरे को सही जगह पर अलग करके प्रदूषण कम करता है और पर्यावरण को बचाता है।",
+        "te": "Idi waste ni accurate ga segregate chesi pollution taggistundi mariyu environment ni protect chestundi.",
+        "ta": "இது கழிவுகளை ஆரம்பத்திலேயே சரியாகப் பிரிப்பதன் மூலம் தவறான முறையில் கழிவுகளைக் கொட்டுவதைக் குறைக்கிறது. இது மறுசுழற்சியை ஊக்குவித்து, மாசுபாட்டைக் குறைத்து நமது சுற்றுச்சூழலைப் பாதுகாக்கிறது."
+      }
+    },
+    {
+      "id": "technologies_used",
+      "patterns": {
+        "en": [
+          "what technologies are used",
+          "tech behind smart bin",
+          "does it need electricity"
+        ],
+        "hi": [
+          "kaun si technology use hoti hai",
+          "kya bijli chahiye"
+        ],
+        "te": [
+          "ee technology use chestundi",
+          "power kavala"
+        ],
+        "ta": [
+          "என்ன தொழில்நுட்பங்கள் பயன்படுத்தப்படுகின்றன",
+          "மின்சாரம் தேவையா"
+        ]
+      },
+      "response": {
+        "en": "The system combines IoT sensors, AI-based image processing, and automation mechanisms controlled by motors. It does require electricity to power these sensors and internal motors.",
+        "hi": "यह सिस्टम IoT सेंसर, AI इमेज प्रोसेसिंग और ऑटोमेशन तकनीक का उपयोग करता है। इसे चलाने के लिए बिजली की ज़रूरत होती है।",
+        "te": "Ee system lo IoT sensors mariyu AI technology use chestaru. Idhinki power supply kavali.",
+        "ta": "இந்த அமைப்பு IoT சென்சார்கள், AI-அடிப்படையிலான பட செயலாக்கம் மற்றும் மோட்டார்கள் மூலம் கட்டுப்படுத்தப்படும் தானியங்கி வழிமுறைகளை ஒருங்கிணைக்கிறது. சென்சார்கள் மற்றும் மோட்டார்கள் இயங்க மின்சாரம் தேவை."
+      }
+    },
+    {
+      "id": "deployment_locations",
+      "patterns": {
+        "en": [
+          "where can this be deployed",
+          "where can i install this",
+          "deployment locations"
+        ],
+        "hi": [
+          "kahan kahan laga sakte hain",
+          "install kahan kare"
+        ],
+        "te": [
+          "ekkada install cheyavachu",
+          "deploy locations"
+        ],
+        "ta": [
+          "இதை எங்கே பொருத்தலாம்",
+          "எந்த இடங்களில் பயன்படுத்தலாம்"
+        ]
+      },
+      "response": {
+        "en": "It can be installed in diverse locations such as public spaces, campuses, large offices, and residential areas to improve community waste management.",
+        "hi": "इसे सार्वजनिक स्थानों, कॉलेजों, ऑफिसों और आवासीय क्षेत्रों में लगाया जा सकता है।",
+        "te": "Idhi public spaces, colleges mariyu offices lo install cheyavachu.",
+        "ta": "இதை பொது இடங்கள், கல்லூரிகள், பெரிய அலுவலகங்கள் மற்றும் குடியிருப்புப் பகுதிகளில் கழிவு மேலாண்மையை மேம்படுத்த நிறுவலாம்."
+      }
+    },
+    {
+      "id": "waste_detection_method",
+      "patterns": {
+        "en": [
+          "how does the bin identify waste",
+          "camera role",
+          "how fast is waste classification",
+          "does lighting affect detection"
+        ],
+        "hi": [
+          "pehchanta kaise hai",
+          "camera ka kya kaam",
+          "kitni der lagti hai"
+        ],
+        "te": [
+          "waste ni ela pechuntundi",
+          "camera enduku",
+          "entha time lagutundi"
+        ],
+        "ta": [
+          "கழிவுகளை இது எப்படி அடையாளம் காணும்",
+          "கேமராவின் பங்கு என்ன",
+          "வெளிச்சம் தேவையா"
+        ]
+      },
+      "response": {
+        "en": "The bin uses a camera to capture images, which are then processed by an AI model to classify waste in just a few seconds. Good lighting helps the AI achieve high accuracy.",
+        "hi": "बिन कैमरा और AI मॉडल का उपयोग कचरे को कुछ ही सेकंड में पहचानने के लिए करता है। अच्छी रोशनी सटीक पहचान में मदद करती है।",
+        "te": "Bin camera toh waste image ni capture chesi AI toh seconds lo identify chestundi.",
+        "ta": "கேமராவைப் பயன்படுத்தி படங்கள் எடுக்கப்பட்டு, AI மாதிரி மூலம் சில நொடிகளில் கழிவுகள் வகைப்படுத்தப்படுகின்றன. நல்ல வெளிச்சம் இருந்தால் AI துல்லியமாகச் செயல்படும்."
+      }
+    },
+    {
+      "id": "waste_types_extended",
+      "patterns": {
+        "en": [
+          "what waste can it detect",
+          "detect plastic items",
+          "recognize food waste",
+          "unclear waste"
+        ],
+        "hi": [
+          "kya plastic pehchanta hai",
+          "khana pehchanta hai",
+          "agar samajh na aaye to"
+        ],
+        "te": [
+          "plastic ni gurtistaunda",
+          "food waste gurtistaunda",
+          "okavela gurtistalekapothe"
+        ],
+        "ta": [
+          "என்ன வகையான கழிவுகளைக் கண்டறியும்",
+          "உணவு கழிவுகளை அடையாளம் காணுமா"
+        ]
+      },
+      "response": {
+        "en": "It detects plastic, wet/organic waste (like food), and general waste. If an item is unclear, the system categorizes it under general waste for safe disposal.",
+        "hi": "यह प्लास्टिक, गीला कचரா (जैसे भोजन) और सामान्य कचरे को पहचानता है। अनिश्चित होने पर यह उसे सामान्य कचरे में डाल देता है।",
+        "te": "Idi plastic, wet waste (food) mariyu general waste ni detect chestundi.",
+        "ta": "இது பிளாஸ்டிக், ஈரமான/இயற்கை கழிவுகள் (உணவு போன்றவை) மற்றும் பொதுவான கழிவுகளைக் கண்டறியும். அடையாளம் காண முடியாவிட்டால், அது பொதுக் கழிவுப் பிரிவில் சேர்க்கப்படும்."
+      }
+    },
+    {
+      "id": "segregation_details",
+      "patterns": {
+        "en": [
+          "how does it separate waste internally",
+          "how many compartments",
+          "mechanism controls",
+          "does it make noise"
+        ],
+        "hi": [
+          "kachra alag kaise hota hai",
+          "kitne compartments hain",
+          "avaj hoti hai kya"
+        ],
+        "te": [
+          "internal ga ela separate avutundi",
+          "enni compartments",
+          "sabdam vastunda"
+        ],
+        "ta": [
+          "உள்ளே எப்படி பிரிக்கப்படுகிறது",
+          "சத்தம் வருமா"
+        ]
+      },
+      "response": {
+        "en": "The bin typically contains three compartments. A motor system rotates the internal divider based on the waste type detected. It operates with minimal noise.",
+        "hi": "बिन में तीन हिस्से होते हैं और एक मोटर कचरे के प्रकार के अनुसार उन्हें घुमाती है। इसमें बहुत कम शोर होता है।",
+        "te": "Bin lo 3 compartments untayi. AI batti motor internal compartments ni rotate chestundi.",
+        "ta": "பின்னுள் வழக்கமாக மூன்று பகுதிகள் இருக்கும். அடையாளம் காணப்பட்ட கழிவு வகையைப் பொறுத்து மோட்டார் அந்தப் பகுதிகளைச் சுழற்றும். இது மிகக் குறைந்த சத்தத்துடன் இயங்கும்."
+      }
+    },
+    {
+      "id": "safety_and_capacity",
+      "patterns": {
+        "en": [
+          "is it safe to use",
+          "can large waste items be disposed",
+          "is the system safe"
+        ],
+        "hi": [
+          "kya yah surakshit hai",
+          "bada kachra daal sakte hain"
+        ],
+        "te": [
+          "idi safe aa",
+          "pedda waste items veyyacha"
+        ],
+        "ta": [
+          "இதயை பயன்படுத்துவது பாதுகாப்பானதா",
+          "பெரிய பொருட்களைப் போடலாமா"
+        ]
+      },
+      "response": {
+        "en": "Yes, it is designed with safety features for universal use. The capacity for large items depends on the specific bin size, but it handles standard waste easily.",
+        "hi": "हाँ, यह पूरी तरह सुरक्षित है। बड़े कचरे की क्षमता बिन के आकार पर निर्भर करती है।",
+        "te": "Avunu, idi chala safe. Capacity bin size mida depend ayuntundi.",
+        "ta": "ஆம், இது பாதுகாப்பாக வடிவமைக்கப்பட்டுள்ளது. பெரிய கழிவுகளுக்கான கொள்ளளவு பின்னியின் அளவைப் பொறுத்தது, ஆனால் சாதாரண கழிவுகளை எளிதாக கையாளும்."
+      }
+    },
+    {
+      "id": "earn_points_logic",
+      "patterns": {
+        "en": [
+          "how to earn eco points",
+          "what factors determine eco points",
+          "heavier waste give more points",
+          "rewarded equally"
+        ],
+        "hi": [
+          "points kaise milte hain",
+          "points weight par depend hai",
+          "kya sab par barabar points"
+        ],
+        "te": [
+          "points ela earn cheyali",
+          "weight batti points vastaya",
+          "anni waste types ki same points aa"
+        ],
+        "ta": [
+          "புள்ளிகளை எப்படி பெறுவது",
+          "எடை அதிகமாக இருந்தால் அதிக புள்ளிகள் கிடைக்குமா"
+        ]
+      },
+      "response": {
+        "en": "Points are earned by disposing waste and are determined by waste type and weight. Recyclable waste like plastic often gives higher rewards than general waste.",
+        "hi": "पॉइंट्स कचरे के प्रकार और वजन के आधार पर मिलते हैं। प्लास्टिक जैसे रीसायकल कचरे पर ज़्यादा पॉइंट्स मिलते हैं।",
+        "te": "Points waste type mariyu weight batti vastayi. Plastic ki general waste kante ekkuva points vastayi.",
+        "ta": "கழிவுகளைப் போடுவதன் மூலம் புள்ளிகளைப் பெறலாம். கழிவு வகை மற்றும் எடையைப் பொறுத்து புள்ளிகள் வழங்கப்படும். பிளாஸ்டிக் போன்ற மறுசுழற்சி செய்யக்கூடிய பொருட்களுக்கு அதிக புள்ளிகள் கிடைக்கும்."
+      }
+    },
+    {
+      "id": "qr_code_purpose",
+      "patterns": {
+        "en": [
+          "what is qr for",
+          "whyqr code",
+          "is qr reusable",
+          "how are points claimed"
+        ],
+        "hi": [
+          "qr code kyun scan kare",
+          "kya qr fir se use kar sakte hain",
+          "points kaise claim kare"
+        ],
+        "te": [
+          "qr code enduku",
+          "qr malli use cheyacha",
+          "points ela claim cheyali"
+        ],
+        "ta": [
+          "QR குறியீட்டின் பயன் என்ன",
+          "புள்ளிகளை எப்படி பெறுவது"
+        ]
+      },
+      "response": {
+        "en": "The QR code links your disposal activity to your account. Each code is unique and time-sensitive for security, ensuring points are credited only once per scan.",
+        "hi": "QR कोड आपकी एक्टिविटी को आपके अकाउंट से जोड़ता है। हर कोड यूनिक और समय-सीमित होता है।",
+        "te": "QR code mee activity ni account toh link chestundi. Prati code unique ga untundi.",
+        "ta": "QR குறியீடு உங்கள் கழிவு நடவடிக்கையை உங்கள் கணக்குடன் இணைக்கிறது. பாதுகாப்பிற்காக ஒவ்வொரு குறியீடும் தனித்துவமானது மற்றும் குறிப்பிட்ட நேரத்திற்கு மட்டுமே செல்லுபடியாகும்."
+      }
+    },
+    {
+      "id": "tracking_and_expiry",
+      "patterns": {
+        "en": [
+          "where can i track points",
+          "do eco points expire",
+          "are rewards credited instantly"
+        ],
+        "hi": [
+          "points kahan dekhen",
+          "points kab expire honge",
+          "kya turant points milenge"
+        ],
+        "te": [
+          "points ekkada chudali",
+          "points eppudu expire avutayi",
+          "points ventane vastaya"
+        ],
+        "ta": [
+          "புள்ளிகளை எங்கே பார்ப்பது",
+          "புள்ளிகள் காலாவதியாகுமா"
+        ]
+      },
+      "response": {
+        "en": "Rewards are credited instantly! You can track them on your dashboard via the website or app. Points expiry depends on the current system policy mentioned in settings.",
+        "hi": "पॉइंट्स तुरंत मिलते हैं! आप उन्हें डैशबोर्ड पर देख सकते हैं। एक्सपायरी पॉलिसी सेटिंग्स में दी गई है।",
+        "te": "Points ventane vastayi. Meeru dashboard lo check chesukovachu. Points expiry policy ni batti untundi.",
+        "ta": "புள்ளிகள் உடனடியாக கணக்கில் சேர்க்கப்படும்! அவற்றை டேஷ்போர்டில் பார்க்கலாம். புள்ளிகளின் காலாவதி காலம் விதிகளுக்கு உட்பட்டது."
+      }
+    },
+    {
+      "id": "redemption_benefits",
+      "patterns": {
+        "en": [
+          "what can i do with points",
+          "shopping discounts",
+          "utility bills with points",
+          "are rewards real",
+          "do brands benefit"
+        ],
+        "hi": [
+          "points ka kya kare",
+          "shopping discount milega",
+          "bill bhar sakte hain",
+          "brands ko kya fayda"
+        ],
+        "te": [
+          "points toh em cheyavachu",
+          "shopping discounts vastaya",
+          "bills pay cheyacha",
+          "brands ki upayogam enti"
+        ],
+        "ta": [
+          "புள்ளிகளை வைத்து என்ன செய்யலாம்",
+          "பொருட்களை வாங்கலாமா",
+          "நிஜமான வெகுமதிகளா"
+        ]
+      },
+      "response": {
+        "en": "Eco points offer real-world value! Redeem them for discounts, coupons, or utility bill payments. It benefits brands too by creating a direct sustainable marketing channel.",
+        "hi": "आप पॉइंट्स से डिस्काउंट कूपन पा सकते हैं या बिल भर सकते हैं। इससे ब्रांड्स को भी टिकाऊ मार्केटिंग में मदद मिलती है।",
+        "te": "Points toh coupons mariyu bills pay cheyavachu. Idi brands ki kuda sustainable marketing lo help chestundi.",
+        "ta": "ஈக்கோ புள்ளிகள் நிஜமான மதிப்பைக் கொண்டவை! அவற்றைப் பயன்படுத்தி சலுகைகள், கூப்பன்கள் அல்லது கட்டணங்களைச் செலுத்தலாம். இது பிராண்டுகளுக்கும் ஒரு நல்ல பசுமை விளம்பர வாய்ப்பாகும்."
+      }
+    },
+    {
+      "id": "maintenance_regular",
+      "patterns": {
+        "en": [
+          "is maintenance required",
+          "bin full cleaning",
+          "why choose this system"
+        ],
+        "hi": [
+          "maintenance chahiye kya",
+          "yah system kyun chune"
+        ],
+        "te": [
+          "maintenance avasarama",
+          "ee system ne enduku"
+        ],
+        "ta": [
+          "பராமரிப்பு தேவையா",
+          "ஏன் இதை பயன்படுத்த வேண்டும்"
+        ]
+      },
+      "response": {
+        "en": "Regular maintenance ensures smooth functioning. Users should choose this system because it rewards responsible disposal while protecting the environment through automation.",
+        "hi": "बेहतर काम के लिए नियमित मेंटेनेंस ज़रूरी है। यह सिस्टम जिम्मेदारी से कचरा डालने पर आपको रिवॉर्ड देता है।",
+        "te": "Regular maintenance system baaga pani cheyadaniki help chestundi. Responsible disposal kosam idi chala manchidi.",
+        "ta": "சீரான பராமரிப்பு இந்த சிஸ்டம் சிறப்பாக இயங்க உதவும். சுற்றுச்சூழலைப் பாதுகாப்பதோடு வெகுமதிகளையும் தருவதால் மக்கள் இதைத் தேர்வு செய்யலாம்."
+      }
+    },
+    {
+      "id": "greetings",
+      "patterns": {
+        "en": [
+          "hi",
+          "hello",
+          "hey",
+          "hii",
+          "namaste",
+          "how are you",
+          "good morning"
+        ],
+        "hi": [
+          "नमस्ते",
+          "हेलो",
+          "कैसे हो",
+          "सुप्रभात"
+        ],
+        "te": [
+          "నమస్కారం",
+          "హలో",
+          "ఎలా ఉన్నారు"
+        ],
+        "ta": [
+          "வணக்கம்",
+          "ஹலோ",
+          "எப்படி இருக்கிறீர்கள்"
+        ]
+      },
+      "response": {
+        "en": "Hello! 🌍 I am your Prithvi Eco-Assistant. How can I help you with waste segregation or rewards today?",
+        "hi": "नमस्ते! 🌍 मैं आपका पृथ्वी इको-असिस्टेंट हूँ। मैं आज आपकी कचरा प्रबंधन में कैसे मदद कर सकता हूँ?",
+        "te": "నమస్కారం! 🌍 నేను మీ పృథ్వీ ఎకో-అసిస్టెంట్. ఈరోజు నేను మీకు ఎలా సహాయపడగలను?",
+        "ta": "வணக்கம்! 🌍 நான் உங்கள் பிரித்வி ஈக்கோ-அசிஸ்டெண்ட். கழிவு மேலாண்மை அல்லது வெகுமதிகள் குறித்து இன்று நான் உங்களுக்கு எப்படி உதவ முடியும்?"
+      }
+    },
+    {
+      "id": "identity",
+      "patterns": {
+        "en": [
+          "who are you",
+          "what is your name",
+          "who made you"
+        ],
+        "hi": [
+          "तुम कौन हो",
+          "तुम्हारा नाम क्या है"
+        ],
+        "te": [
+          "మీరు ఎవరు",
+          "మీ పేరు ఏమిటి"
+        ],
+        "ta": [
+          "யார் நீங்கள்",
+          "உங்கள் பெயர் என்ன"
+        ]
+      },
+      "response": {
+        "en": "I am the Prithvi Eco-Assistant, a smart rule-based AI designed to help you recycle better and earn rewards! 🚀",
+        "hi": "मै पृथ्वी इको-असिस्टेंट हूँ, जो आपको रीसाइक्लिंग और रिवॉर्ड कमाने में मदद करने के लिए बनाया गया है! 🚀",
+        "te": "నేను పృథ్వీ ఎకో-అసిస్టెంట్, మీకు రీసైక్లింగ్ మరియు రివార్డ్స్ పొందడంలో సహాయపడతాను! 🚀",
+        "ta": "நான் பிரித்வி ஈக்கோ-அசிஸ்டெண்ட், கழிவுகளை மறுசுழற்சி செய்யவும் வெகுமதிகளைப் பெறவும் உங்களுக்கு உதவ வடிவமைக்கப்பட்ட ஓர் அறிவார்ந்த கருவி! 🚀"
+      }
+    }
+  ],
+  "fallback": {
+    "en": "Sorry, I couldn’t understand that. Please try asking in a different way or contact support for help.",
+    "hi": "क्षமா करें, मैं उसे समझ नहीं पाया। कृपया अलग तरह से पूछें या सहायता के लिए संपर्क करें।",
+    "te": "Kshaminchandi, naku artham kaledu. Dayachesi maro vidhanga adagandi.",
+    "ta": "மன்னிக்கவும், என்னால் இதைப் புரிந்துகொள்ள முடியவில்லை. தயவுசெய்து வேறு விதமாகக் கேட்கவும்."
+  }
+}

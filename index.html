@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+`
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prithvi | Home</title>
+    <link rel="stylesheet" href="landing-style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="manifest" href="manifest.json">
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js');
+            });
+        }
+    </script>
+</head>
+
+<body>
+    <!-- Abstract Background Elements -->
+    <div class="bg-blur top-left"></div>
+    <div class="bg-blur bottom-right"></div>
+
+    <!-- Smart Navbar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-leaf logo-icon"></i>
+                <span>Prithvi</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#rewards">Rewards</a></li>
+            </ul>
+            <a href="login.html" class="nav-login-btn">
+                <span>Start Earning <i class="fas fa-arrow-right"></i></span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content reveal fade-up">
+            <div class="badge">
+                <i class="fas fa-star"></i> #1 Smart Bin System
+            </div>
+            <h1 id="hero-headline">Recycle. Earn. <span class="highlight">Thrive.</span></h1>
+            <p>Join the green revolution. Dispose of your waste responsibly in our smart bins and earn Prithvi for
+                real-world rewards.</p>
+            <div class="hero-cta">
+                <a href="login.html" class="btn-primary">
+                    Get Started <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#how-it-works" class="btn-secondary">
+                    Learn More
+                </a>
+            </div>
+            <div class="stats-row">
+                <div class="stat-item">
+                    <h3>1M+</h3>
+                    <p>Items Recycled</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <h3>50K+</h3>
+                    <p>Active Users</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <h3>100+</h3>
+                    <p>Reward Partners</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="features-section">
+        <div class="section-header reveal fade-up">
+            <h2>How It Works</h2>
+            <p>Three simple steps to make a difference and get rewarded.</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card reveal slide-left">
+                <div class="card-icon-wrapper">
+                    <i class="fas fa-qrcode"></i>
+                </div>
+                <h3>1. Scan & Unlock</h3>
+                <p>Use your Prithvi app to scan the QR code on any of our smart bins to unlock the deposit door
+                    securely.</p>
+            </div>
+
+            <div class="feature-card reveal fade-up" style="transition-delay: 0.2s;">
+                <div class="card-icon-wrapper">
+                    <i class="fas fa-recycle"></i>
+                </div>
+                <h3>2. Deposit Waste</h3>
+                <p>Drop your recyclables in. Our AI-powered sensors automatically sort and calculate the environmental
+                    impact of your deposit.</p>
+            </div>
+
+            <div class="feature-card reveal slide-right" style="transition-delay: 0.4s;">
+                <div class="card-icon-wrapper">
+                    <i class="fas fa-gift"></i>
+                </div>
+                <h3>3. Earn Points</h3>
+                <p>Points are instantly credited to your account. Redeem them for discounts, gift cards, or donate to
+                    green initiatives.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bottom-cta reveal fade-up">
+        <div class="cta-card">
+            <div class="cta-content">
+                <h2>Ready to turn trash into treasure?</h2>
+                <p>Create your account today and get 50 bonus Prithvi on your first deposit.</p>
+            </div>
+            <a href="login.html" class="btn-primary large">
+                Join Now <i class="fas fa-user-plus"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="logo">
+                <i class="fas fa-leaf logo-icon"></i> Prithvi
+            </div>
+            <p>&copy; 2026 TeamTitans. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Eco Assistant Widget -->
+    <div id="eco-chat-widget">
+        <div id="eco-chat-header">
+            <span><i class="fas fa-robot text-white mr-2"></i> Eco Assistant</span>
+            <i class="fas fa-times" id="eco-chat-close" style="cursor:pointer; opacity:0.8; transition:0.2s;"></i>
+        </div>
+        <div id="eco-chat-body"></div>
+        <div id="eco-chat-input-area">
+            <input type="text" id="eco-chat-input" placeholder="Ask about recycling..." />
+            <button id="eco-chat-send"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+    <button id="eco-chat-fab" class="hover-lift pulse-green"><i class="fas fa-leaf"></i></button>
+
+    <!-- Accessibility Menu -->
+    <div id="access-menu" style="display:none; position:fixed; bottom:110px; right:105px; background:#1e293b; border:1px solid rgba(255,255,255,0.1); padding:20px; border-radius:16px; z-index:10002; color:white; box-shadow:0 15px 30px rgba(0,0,0,0.3); width: 220px;">
+        <h5 class="mb-3 border-bottom pb-2" style="border-bottom: 1px solid rgba(255,255,255,0.1); margin-bottom: 15px; padding-bottom: 10px;">Accessibility</h5>
+        
+        <label class="small text-muted mb-1" style="display: block; font-size: 0.8rem; color: #a0aec0; margin-bottom: 5px;">Language</label>
+        <select id="lang-selector" style="width: 100%; background:rgba(0,0,0,0.3); color:white; border:1px solid rgba(255,255,255,0.2); border-radius:8px; padding:10px; margin-bottom: 20px; outline: none;">
+            <option value="en">English</option>
+            <option value="hi">Hindi</option>
+            <option value="te">Telugu</option>
+            <option value="ta">Tamil</option>
+        </select>
+        
+        <label class="small text-muted mb-1 d-flex align-items-center justify-content-between" style="display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem;">
+            Text-to-Speech
+            <input type="checkbox" id="tts-toggle" style="width: 20px; height: 20px; accent-color: #4caf50; cursor: pointer;">
+        </label>
+    </div>
+    <button id="access-fab" class="hover-lift" onclick="document.getElementById('access-menu').style.display = document.getElementById('access-menu').style.display === 'none' ? 'block' : 'none'"><i class="fas fa-universal-access"></i></button>
+
+    <!-- Hidden Google Translate Element -->
+    <div id="google_translate_element" style="display:none;"></div>
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({pageLanguage: 'en', includedLanguages: 'en,hi,te,ta', autoDisplay: false}, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <script src="config.js"></script>
+    <script src="landing-script.js"></script>
+</body>
+
+</html>
